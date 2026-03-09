@@ -1,0 +1,112 @@
+[
+  {
+    "question": "Quel mot-clé permet de déclarer une variable qui ne peut pas être réassignée ?",
+    "options": ["let", "const", "var", "static"],
+    "answer": "const"
+  },
+  {
+    "question": "Que retourne typeof null en JavaScript ?",
+    "options": ["null", "object", "undefined", "boolean"],
+    "answer": "object"
+  },
+  {
+    "question": "Quelle méthode permet d'ajouter un élément à la fin d'un tableau ?",
+    "options": ["push()", "pop()", "shift()", "concat()"],
+    "answer": "push()"
+  },
+  {
+    "question": "Quelle méthode transforme un JSON string en objet JavaScript ?",
+    "options": ["JSON.parse()", "JSON.stringify()", "JSON.convert()", "JSON.toObject()"],
+    "answer": "JSON.parse()"
+  },
+  {
+    "question": "Quelle structure permet de répéter du code tant qu'une condition est vraie ?",
+    "options": ["if", "for", "while", "switch"],
+    "answer": "while"
+  },
+  {
+    "question": "Quel opérateur est utilisé pour comparer valeur ET type ?",
+    "options": ["==", "=", "===", "!="],
+    "answer": "==="
+  },
+  {
+    "question": "Quel mot-clé permet de créer une fonction ?",
+    "options": ["method", "function", "func", "def"],
+    "answer": "function"
+  },
+  {
+    "question": "Quelle méthode transforme un objet JavaScript en JSON string ?",
+    "options": ["JSON.parse()", "JSON.stringify()", "JSON.encode()", "JSON.object()"],
+    "answer": "JSON.stringify()"
+  },
+  {
+    "question": "Quel est le résultat de 2 + '2' en JavaScript ?",
+    "options": ["4", "22", "NaN", "undefined"],
+    "answer": "22"
+  },
+  {
+    "question": "Quel mot-clé permet d'hériter d'une classe en JavaScript ?",
+    "options": ["extends", "inherits", "super", "prototype"],
+    "answer": "extends"
+  },
+  {
+    "question": "Quelle méthode permet de supprimer le dernier élément d'un tableau ?",
+    "options": ["shift()", "pop()", "splice()", "remove()"],
+    "answer": "pop()"
+  },
+  {
+    "question": "Quelle fonction permet d'exécuter du code après un délai ?",
+    "options": ["delay()", "setTimeout()", "setInterval()", "wait()"],
+    "answer": "setTimeout()"
+  },
+  {
+    "question": "Que signifie DOM ?",
+    "options": [
+      "Document Object Model",
+      "Data Object Model",
+      "Digital Ordinance Model",
+      "Document Orientation Module"
+    ],
+    "answer": "Document Object Model"
+  },
+  {
+    "question": "Quelle méthode permet de sélectionner un élément par son ID ?",
+    "options": [
+      "document.querySelectorAll()",
+      "document.getElementById()",
+      "document.getElementsByClassName()",
+      "document.select()"
+    ],
+    "answer": "document.getElementById()"
+  },
+  {
+    "question": "Quel mot-clé permet de gérer les erreurs en JavaScript ?",
+    "options": ["error", "catch", "try", "throw"],
+    "answer": "try"
+  },
+  {
+    "question": "Quel objet est utilisé pour travailler avec des promesses asynchrones ?",
+    "options": ["Promise", "Async", "Future", "Callback"],
+    "answer": "Promise"
+  },
+  {
+    "question": "Quelle méthode permet de parcourir un tableau et retourner un nouveau tableau ?",
+    "options": ["forEach()", "map()", "filter()", "reduce()"],
+    "answer": "map()"
+  },
+  {
+    "question": "Quel mot-clé est utilisé pour déclarer une fonction asynchrone ?",
+    "options": ["await", "async", "promise", "defer"],
+    "answer": "async"
+  },
+  {
+    "question": "Quelle méthode permet de filtrer les éléments d'un tableau selon une condition ?",
+    "options": ["filter()", "map()", "reduce()", "slice()"],
+    "answer": "filter()"
+  },
+  {
+    "question": "Quel mot-clé permet d'accéder au prototype d'un objet ?",
+    "options": ["prototype", "__proto__", "inherit", "extend"],
+    "answer": "__proto__"
+  }
+]

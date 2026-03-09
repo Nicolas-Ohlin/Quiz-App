@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@keyframes progress {
+  0% { width: 0; }
+  100% { width: 100%; }
+}
+
+#progress-bar1 {
+  animation: progress 30s ease-in-out backwards;
+}   
+
+
